@@ -1,16 +1,18 @@
 # claude-code-development-skills
 
-个人维护的 Claude Code skills 集合。
+个人维护的 Claude Code skills 集合，以 plugin marketplace（`development-skills`）形式分发。
 
 ## 安装
 
-把某个 skill 目录复制（或软链）到用户级 skills 目录即可全项目可用：
-
 ```bash
-cp -R <skill>/ ~/.claude/skills/<skill>/
+claude plugin marketplace add tuoxie2046/claude-code-development-skills
+claude plugin install sdd@development-skills
 ```
 
-放到某项目的 `.claude/skills/<skill>/` 则仅该项目可用、可随仓库分发。
+或在 Claude Code 内执行 `/plugin`，从 development-skills marketplace 安装。
+
+仓库布局：`.claude-plugin/marketplace.json` 注册各插件；每个插件位于
+`plugins/<name>/`，skills 在其 `skills/` 子目录下。
 
 ## Skills
 

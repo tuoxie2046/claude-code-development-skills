@@ -1,0 +1,8 @@
+{
+  "name": "sdd",
+  "description": "Specs-Driven Development（spex 风格规约驱动开发）。DIG 三大件：Decision 决策记录 / Iteration 迭代记录 / Generation 双向生成。动作：init / dr / ir / implement IR-XXX / status。",
+  "version": "0.1.0",
+  "author": {
+    "name": "Yu Jinze"
+  }
+}

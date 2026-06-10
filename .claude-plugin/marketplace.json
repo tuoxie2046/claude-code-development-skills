@@ -1,0 +1,13 @@
+{
+  "name": "development-skills",
+  "owner": {
+    "name": "Yu Jinze"
+  },
+  "plugins": [
+    {
+      "name": "sdd",
+      "source": "./plugins/sdd",
+      "description": "Specs-Driven Development（spex 风格规约驱动开发）：init / dr / ir / implement / status"
+    }
+  ]
+}
