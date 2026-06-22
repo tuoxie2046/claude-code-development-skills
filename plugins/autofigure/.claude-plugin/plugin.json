@@ -1,0 +1,8 @@
+{
+  "name": "autofigure",
+  "description": "AutoFigure / AutoFigure-Edit figure generation: OpenAI gpt-image-2 raster -> local SAM3 + RMBG-2.0 + OpenAI gpt-5.5 SVG re-draw -> editable SVG + margin-free PDF for paper method / architecture / pipeline diagrams.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Yu Jinze"
+  }
+}

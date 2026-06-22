@@ -8,6 +8,11 @@
       "name": "sdd",
       "source": "./plugins/sdd",
       "description": "Specs-Driven Development（spex 风格规约驱动开发）：init / dr / ir / implement / status"
+    },
+    {
+      "name": "autofigure",
+      "source": "./plugins/autofigure",
+      "description": "AutoFigure / AutoFigure-Edit 画图：OpenAI gpt-image-2 生草图 → 本地 SAM3+RMBG-2.0 → OpenAI gpt-5.5 重绘为可编辑 SVG，并导出无边距 PDF（论文方法图/架构图/流程图）"
     }
   ]
 }
